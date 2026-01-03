@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #a78bfa;
+}
+
+/* APP LAYOUT */
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    background: white;
+    padding: 20px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.profile h3 {
+    margin-top: 10px;
+}
+
+.filters {
+     margin-top: 38px; 
+    display: bottom;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filters h4 {
+    margin-bottom: 30px;
+}
+
+
+
+.tag {
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    width: fit-content;
+}
+
+.pink { background: #f9a8d4; }
+.blue { background: #7dd3fc; }
+.yellow { background: #fde047; }
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 40px;
+}
+
+.main h1 {
+    margin-bottom: 20px;
+}
+
+/* TASK INPUT */
+.task-input {
+    background: #ffffff;
+    padding: 14px 16px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.task-input input[type="text"] {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+.icons {
+    display: flex;
+    gap: 8px;
+}
+
+.icons input {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f1f5f9;
+    cursor: pointer;
+}
+
+/* ADD BUTTON */
+button {
+    background: #10c440;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* DELETE BUTTON (CLEAN CROSS) */
+#taskList li button {
+    background: transparent;   /* no box */
+    border: none;
+    color: #ef4444;            /* red cross */
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+#taskList li button:hover {
+    background: #fee2e2;       /* light red hover */
+    transform: scale(1.1);
+}
+
+
+/* TASK LIST */
+#taskList {
+    list-style: none;
+}
+
+/* 👇 UPDATED TASK CARD */
+#taskList li {
+    background: white;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+
+    /* width control */
+    width: 92%;              /* input se thoda chhota */
+    margin-left: auto;
+    margin-right: auto;
+
+    border-radius: 16px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* HOVER EFFECT */
+#taskList li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+}
+
+/* LEFT SIDE */
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* CIRCLE */
+.circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid #9ca3af;
+    cursor: pointer;
+}
+
+/* CATEGORY COLORS */
+.circle.pink { border-color: #ec4899; }
+.circle.blue { border-color: #0ea5e9; }
+.circle.yellow { border-color: #eab308; }
+
+/* DONE STATE */
+.circle.done {
+    border-color: #9ca3af;
+    opacity: 0.5;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="https://i.pravatar.cc/80" />
+            <h3>My Profile</h3>
+            <p>Ashutosh</p>
+        </div>
+
+        <div class="filters">
+            <h4>My Tasks</h4>
+            <div class="tag pink">Personal</div>
+            <div class="tag blue">others</div>
+            <div class="tag yellow">Work</div>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+        <h1>My Tasks</h1>
+
+        <!-- INPUT AREA -->
+       <div class="task-input">
+    <input type="text" id="taskInput" placeholder="What is your next task?">
+
+    <div class="icons">
+        <input type="date" id="taskDate">
+        <input type="time" id="taskTime">
+    </div>
+
+    <select id="taskColor">
+        <option value="pink">Personal</option>
+        <option value="blue">others</option>
+        <option value="yellow">Work</option>
+    </select>
+
+    <button id="addBtn">Add</button>
+</div>
+
+
+        <!-- TASK LIST -->
+        <ul id="taskList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
